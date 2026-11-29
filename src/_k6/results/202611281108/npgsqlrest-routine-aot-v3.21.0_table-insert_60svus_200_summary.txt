@@ -1,0 +1,22 @@
+     ✓ npgsqlrest-routine-aot-v3.21.0 status is 200
+     ✓ npgsqlrest-routine-aot-v3.21.0 response is JSON
+     ✓ npgsqlrest-routine-aot-v3.21.0 response is the new row
+
+     checks.........................: 100.00% ✓ 8377137      ✗ 0      
+     data_received..................: 765 MB  11 MB/s
+     data_sent......................: 650 MB  9.3 MB/s
+     hold_reqs......................: 2479164 35415.007738/s
+     http_req_blocked...............: avg=2.32µs  min=740ns    med=1.69µs  max=35.6ms   p(90)=2.44µs  p(95)=2.9µs   p(99)=5.91µs  
+     http_req_connecting............: avg=33ns    min=0s       med=0s      max=11.06ms  p(90)=0s      p(95)=0s      p(99)=0s      
+   ✓ http_req_duration..............: avg=4.41ms  min=604.47µs med=4.2ms   max=121.33ms p(90)=5.98ms  p(95)=7.4ms   p(99)=11.09ms 
+       { expected_response:true }...: avg=4.41ms  min=604.47µs med=4.2ms   max=121.33ms p(90)=5.98ms  p(95)=7.4ms   p(99)=11.09ms 
+   ✓ http_req_failed................: 0.00%   ✓ 0            ✗ 2792379
+     http_req_receiving.............: avg=26.21µs min=6.53µs   med=16.31µs max=48.02ms  p(90)=25.55µs p(95)=36.15µs p(99)=179.01µs
+     http_req_sending...............: avg=11.37µs min=2.92µs   med=6.91µs  max=37.25ms  p(90)=9.22µs  p(95)=13.67µs p(99)=90.2µs  
+     http_req_tls_handshaking.......: avg=0s      min=0s       med=0s      max=0s       p(90)=0s      p(95)=0s      p(99)=0s      
+     http_req_waiting...............: avg=4.37ms  min=564.24µs med=4.18ms  max=121.25ms p(90)=5.93ms  p(95)=7.34ms  p(99)=10.93ms 
+     http_reqs......................: 2792379 39889.302964/s
+     iteration_duration.............: avg=4.64ms  min=740.81µs med=4.33ms  max=121.66ms p(90)=6.34ms  p(95)=7.83ms  p(99)=13.05ms 
+     iterations.....................: 2792379 39889.302964/s
+     vus............................: 200     min=19         max=200  
+     vus_max........................: 200     min=200        max=200  

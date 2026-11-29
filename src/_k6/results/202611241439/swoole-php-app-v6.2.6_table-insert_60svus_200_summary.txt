@@ -2,21 +2,21 @@
      ✓ swoole-php-app-v6.2.6 response is JSON
      ✓ swoole-php-app-v6.2.6 response is the new row
 
-     checks.........................: 100.00% ✓ 685767      ✗ 0     
-     data_received..................: 65 MB   929 kB/s
-     data_sent......................: 51 MB   730 kB/s
-     hold_reqs......................: 198459  2831.521204/s
-     http_req_blocked...............: avg=4.45µs  min=880ns  med=3.4µs   max=21.28ms  p(90)=5.07µs  p(95)=5.83µs  p(99)=18.6µs  
-     http_req_connecting............: avg=356ns   min=0s     med=0s      max=21.19ms  p(90)=0s      p(95)=0s      p(99)=0s      
-   ✓ http_req_duration..............: avg=56.67ms min=1.1ms  med=57.06ms max=272.42ms p(90)=77.1ms  p(95)=82.75ms p(99)=122.37ms
-       { expected_response:true }...: avg=56.67ms min=1.1ms  med=57.06ms max=272.42ms p(90)=77.1ms  p(95)=82.75ms p(99)=122.37ms
-   ✓ http_req_failed................: 0.00%   ✓ 0           ✗ 228589
-     http_req_receiving.............: avg=48.07µs min=9.09µs med=45.55µs max=4.11ms   p(90)=66.37µs p(95)=75.78µs p(99)=106.72µs
-     http_req_sending...............: avg=19.9µs  min=3.87µs med=15.49µs max=769.87µs p(90)=32.27µs p(95)=36.72µs p(99)=68.11µs 
-     http_req_tls_handshaking.......: avg=0s      min=0s     med=0s      max=0s       p(90)=0s      p(95)=0s      p(99)=0s      
-     http_req_waiting...............: avg=56.6ms  min=1.05ms med=57ms    max=272.35ms p(90)=77.03ms p(95)=82.68ms p(99)=122.28ms
-     http_reqs......................: 228589  3261.402105/s
-     iteration_duration.............: avg=56.89ms min=1.38ms med=57.28ms max=272.61ms p(90)=77.32ms p(95)=82.97ms p(99)=122.61ms
-     iterations.....................: 228589  3261.402105/s
-     vus............................: 200     min=19        max=200 
-     vus_max........................: 200     min=200       max=200 
+     checks.........................: 100.00% ✓ 5105037      ✗ 0      
+     data_received..................: 486 MB  6.9 MB/s
+     data_sent......................: 381 MB  5.4 MB/s
+     hold_reqs......................: 1487646 21250.417196/s
+     http_req_blocked...............: avg=2.24µs  min=720ns    med=1.8µs   max=16.99ms p(90)=2.61µs  p(95)=3.05µs  p(99)=6.05µs  
+     http_req_connecting............: avg=42ns    min=0s       med=0s      max=12.96ms p(90)=0s      p(95)=0s      p(99)=0s      
+   ✓ http_req_duration..............: avg=7.51ms  min=714.95µs med=7.97ms  max=85.8ms  p(90)=8.97ms  p(95)=9.17ms  p(99)=10.89ms 
+       { expected_response:true }...: avg=7.51ms  min=714.95µs med=7.97ms  max=85.8ms  p(90)=8.97ms  p(95)=9.17ms  p(99)=10.89ms 
+   ✓ http_req_failed................: 0.00%   ✓ 0            ✗ 1701679
+     http_req_receiving.............: avg=27.63µs min=7.22µs   med=18.57µs max=21.28ms p(90)=30.15µs p(95)=62.87µs p(99)=206.2µs 
+     http_req_sending...............: avg=11.95µs min=3.29µs   med=7.35µs  max=17.26ms p(90)=11.03µs p(95)=23.49µs p(99)=113.74µs
+     http_req_tls_handshaking.......: avg=0s      min=0s       med=0s      max=0s      p(90)=0s      p(95)=0s      p(99)=0s      
+     http_req_waiting...............: avg=7.47ms  min=684.06µs med=7.94ms  max=85.75ms p(90)=8.93ms  p(95)=9.13ms  p(99)=10.75ms 
+     http_reqs......................: 1701679 24307.791426/s
+     iteration_duration.............: avg=7.63ms  min=799.4µs  med=8.07ms  max=85.96ms p(90)=9.08ms  p(95)=9.28ms  p(99)=11.18ms 
+     iterations.....................: 1701679 24307.791426/s
+     vus............................: 200     min=19         max=200  
+     vus_max........................: 200     min=200        max=200  

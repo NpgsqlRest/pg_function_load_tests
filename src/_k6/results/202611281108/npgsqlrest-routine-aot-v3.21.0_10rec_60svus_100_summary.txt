@@ -1,0 +1,23 @@
+     ✓ npgsqlrest-routine-aot-v3.21.0 status is 200
+     ✓ npgsqlrest-routine-aot-v3.21.0 response is JSON
+     ✓ npgsqlrest-routine-aot-v3.21.0 response has all data records
+     ✓ npgsqlrest-routine-aot-v3.21.0 response first item has expected fields
+
+     checks.........................: 100.00% ✓ 4266048      ✗ 0      
+     data_received..................: 7.6 GB  109 MB/s
+     data_sent......................: 581 MB  8.3 MB/s
+     hold_reqs......................: 952725  13609.518766/s
+     http_req_blocked...............: avg=3.18µs   min=640ns    med=1.99µs  max=17.62ms p(90)=3.32µs   p(95)=4.04µs  p(99)=8.54µs  
+     http_req_connecting............: avg=71ns     min=0s       med=0s      max=14.15ms p(90)=0s       p(95)=0s      p(99)=0s      
+   ✓ http_req_duration..............: avg=5.35ms   min=934.07µs med=4.56ms  max=74.54ms p(90)=9.41ms   p(95)=11.62ms p(99)=16.01ms 
+       { expected_response:true }...: avg=5.35ms   min=934.07µs med=4.56ms  max=74.54ms p(90)=9.41ms   p(95)=11.62ms p(99)=16.01ms 
+   ✓ http_req_failed................: 0.00%   ✓ 0            ✗ 1066512
+     http_req_receiving.............: avg=143.93µs min=10.35µs  med=24.84µs max=26.79ms p(90)=131.73µs p(95)=237.2µs p(99)=4.27ms  
+     http_req_sending...............: avg=26.24µs  min=3.14µs   med=7.43µs  max=29.14ms p(90)=19.38µs  p(95)=71.63µs p(99)=151.26µs
+     http_req_tls_handshaking.......: avg=0s       min=0s       med=0s      max=0s      p(90)=0s       p(95)=0s      p(99)=0s      
+     http_req_waiting...............: avg=5.18ms   min=890.59µs med=4.47ms  max=74ms    p(90)=9.09ms   p(95)=10.95ms p(99)=14.6ms  
+     http_reqs......................: 1066512 15234.947207/s
+     iteration_duration.............: avg=6.08ms   min=1.22ms   med=5.15ms  max=75.01ms p(90)=10.72ms  p(95)=12.93ms p(99)=17.26ms 
+     iterations.....................: 1066512 15234.947207/s
+     vus............................: 100     min=10         max=100  
+     vus_max........................: 100     min=100        max=100  

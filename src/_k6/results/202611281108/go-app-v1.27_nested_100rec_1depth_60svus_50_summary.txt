@@ -1,0 +1,24 @@
+     ✓ go-app-v1.27 status is 200
+     ✓ go-app-v1.27 response is JSON
+     ✓ go-app-v1.27 response has all records
+     ✗ go-app-v1.27 response has nested structure
+      ↳  0% — ✓ 0 / ✗ 1439996
+
+     checks.........................: 75.00%  ✓ 4319988      ✗ 1439996
+     data_received..................: 5.6 GB  81 MB/s
+     data_sent......................: 158 MB  2.3 MB/s
+     hold_reqs......................: 1310806 18725.244381/s
+     http_req_blocked...............: avg=2.75µs  min=760ns    med=1.81µs  max=9.99ms  p(90)=3.04µs  p(95)=3.68µs   p(99)=7.84µs  
+     http_req_connecting............: avg=13ns    min=0s       med=0s      max=4.8ms   p(90)=0s      p(95)=0s       p(99)=0s      
+   ✓ http_req_duration..............: avg=1.7ms   min=259.85µs med=1.39ms  max=18.2ms  p(90)=3.15ms  p(95)=3.98ms   p(99)=6.09ms  
+       { expected_response:true }...: avg=1.7ms   min=259.85µs med=1.39ms  max=18.2ms  p(90)=3.15ms  p(95)=3.98ms   p(99)=6.09ms  
+   ✓ http_req_failed................: 0.00%   ✓ 0            ✗ 1439996
+     http_req_receiving.............: avg=57.21µs min=6.2µs    med=17.27µs max=17.39ms p(90)=40.79µs p(95)=140.89µs p(99)=602.9µs 
+     http_req_sending...............: avg=15.8µs  min=2.39µs   med=6µs     max=13.22ms p(90)=11.62µs p(95)=24.04µs  p(99)=131.55µs
+     http_req_tls_handshaking.......: avg=0s      min=0s       med=0s      max=0s      p(90)=0s      p(95)=0s       p(99)=0s      
+     http_req_waiting...............: avg=1.63ms  min=240.97µs med=1.33ms  max=16.36ms p(90)=3.03ms  p(95)=3.81ms   p(99)=5.7ms   
+     http_reqs......................: 1439996 20570.761049/s
+     iteration_duration.............: avg=2.24ms  min=441.71µs med=1.82ms  max=26.95ms p(90)=4.02ms  p(95)=5.21ms   p(99)=8.06ms  
+     iterations.....................: 1439996 20570.761049/s
+     vus............................: 50      min=5          max=50   
+     vus_max........................: 50      min=50         max=50   

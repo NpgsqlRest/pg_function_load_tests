@@ -33,6 +33,6 @@ Memory and CPU usage per service, measured ONLY during that service's test windo
 | npgsqlrest-routine-jit-v3.21.0 | 421.51 | 175.34 | 297.07 |
 | npgsqlrest-routine-jit-v4.1.0 | 204.50 | 129.51 | 224.87 |
 | postgraphile-v5.2.1 | 1309.23 | 849.60 | 270.16 |
-| postgrest-v16.6 | 115.86 | 63.90 | 223.86 |
+| postgrest-v16.6 | 141.99 | 82.73 | 228.11 |
 | rust-app-v1.100.0 | 137.46 | 39.32 | 240.24 |
-| swoole-php-app-v6.2.6 | 41.31 | 25.95 | 144.33 |
+| swoole-php-app-v6.2.6 | 146.01 | 82.08 | 310.96 |

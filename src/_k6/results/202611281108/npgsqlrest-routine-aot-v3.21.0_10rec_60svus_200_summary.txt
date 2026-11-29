@@ -1,0 +1,23 @@
+     ✓ npgsqlrest-routine-aot-v3.21.0 status is 200
+     ✓ npgsqlrest-routine-aot-v3.21.0 response is JSON
+     ✓ npgsqlrest-routine-aot-v3.21.0 response has all data records
+     ✓ npgsqlrest-routine-aot-v3.21.0 response first item has expected fields
+
+     checks.........................: 100.00% ✓ 4431180      ✗ 0      
+     data_received..................: 7.9 GB  113 MB/s
+     data_sent......................: 604 MB  8.6 MB/s
+     hold_reqs......................: 978030  13969.842034/s
+     http_req_blocked...............: avg=4.35µs   min=910ns    med=2.27µs  max=39.25ms  p(90)=3.63µs   p(95)=4.41µs   p(99)=9.07µs 
+     http_req_connecting............: avg=392ns    min=0s       med=0s      max=17.5ms   p(90)=0s       p(95)=0s       p(99)=0s     
+   ✓ http_req_duration..............: avg=10.08ms  min=973.76µs med=8.35ms  max=90.12ms  p(90)=19.52ms  p(95)=23.14ms  p(99)=30.43ms
+       { expected_response:true }...: avg=10.08ms  min=973.76µs med=8.35ms  max=90.12ms  p(90)=19.52ms  p(95)=23.14ms  p(99)=30.43ms
+   ✓ http_req_failed................: 0.00%   ✓ 0            ✗ 1107795
+     http_req_receiving.............: avg=363.73µs min=10.62µs  med=24.71µs max=71.07ms  p(90)=163.27µs p(95)=403.76µs p(99)=11.14ms
+     http_req_sending...............: avg=39.04µs  min=3.48µs   med=7.83µs  max=77.86ms  p(90)=36.38µs  p(95)=87.15µs  p(99)=154µs  
+     http_req_tls_handshaking.......: avg=0s       min=0s       med=0s      max=0s       p(90)=0s       p(95)=0s       p(99)=0s     
+     http_req_waiting...............: avg=9.68ms   min=939µs    med=8.21ms  max=49.55ms  p(90)=18.48ms  p(95)=21.5ms   p(99)=26.81ms
+     http_reqs......................: 1107795 15823.360383/s
+     iteration_duration.............: avg=11.71ms  min=1.31ms   med=9.58ms  max=104.51ms p(90)=22.25ms  p(95)=26.55ms  p(99)=35.61ms
+     iterations.....................: 1107795 15823.360383/s
+     vus............................: 200     min=19         max=200  
+     vus_max........................: 200     min=200        max=200  

@@ -1,0 +1,23 @@
+     ✓ swoole-php-app-v6.2.6 status is 200
+     ✓ swoole-php-app-v6.2.6 response is JSON
+     ✓ swoole-php-app-v6.2.6 response has all data records
+     ✓ swoole-php-app-v6.2.6 response first item has expected fields
+
+     checks.........................: 100.00% ✓ 28880      ✗ 0   
+     data_received..................: 522 MB  7.5 MB/s
+     data_sent......................: 3.7 MB  53 kB/s
+     hold_reqs......................: 6196    88.509252/s
+     http_req_blocked...............: avg=6.34µs   min=1.72µs  med=5.19µs   max=1.08ms   p(90)=7.46µs   p(95)=9.14µs   p(99)=32.16µs 
+     http_req_connecting............: avg=36ns     min=0s      med=0s       max=266.35µs p(90)=0s       p(95)=0s       p(99)=0s      
+   ✓ http_req_duration..............: avg=5.56ms   min=2.38ms  med=5.6ms    max=25.79ms  p(90)=6.07ms   p(95)=6.32ms   p(99)=7.17ms  
+       { expected_response:true }...: avg=5.56ms   min=2.38ms  med=5.6ms    max=25.79ms  p(90)=6.07ms   p(95)=6.32ms   p(99)=7.17ms  
+   ✓ http_req_failed................: 0.00%   ✓ 0          ✗ 7220
+     http_req_receiving.............: avg=237.05µs min=42.95µs med=202.17µs max=3.79ms   p(90)=390.27µs p(95)=480.16µs p(99)=924.7µs 
+     http_req_sending...............: avg=25.96µs  min=6.6µs   med=18.85µs  max=743.43µs p(90)=34.18µs  p(95)=53.69µs  p(99)=177.86µs
+     http_req_tls_handshaking.......: avg=0s       min=0s      med=0s       max=0s       p(90)=0s       p(95)=0s       p(99)=0s      
+     http_req_waiting...............: avg=5.29ms   min=2.19ms  med=5.35ms   max=25.54ms  p(90)=5.74ms   p(95)=5.94ms   p(99)=6.89ms  
+     http_reqs......................: 7220    103.136991/s
+     iteration_duration.............: avg=9.67ms   min=3.97ms  med=9.32ms   max=29.08ms  p(90)=11.36ms  p(95)=11.74ms  p(99)=12.52ms 
+     iterations.....................: 7220    103.136991/s
+     vus............................: 1       min=1        max=1 
+     vus_max........................: 1       min=1        max=1 

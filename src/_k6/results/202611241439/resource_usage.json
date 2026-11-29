@@ -140,9 +140,9 @@
     "avgCpu": 270.16
   },
   "postgrest-v16.6": {
-    "peakMemMb": 115.86,
-    "avgMemMb": 63.9,
-    "avgCpu": 223.86
+    "peakMemMb": 141.99,
+    "avgMemMb": 82.73,
+    "avgCpu": 228.11
   },
   "rust-app-v1.100.0": {
     "peakMemMb": 137.46,
@@ -150,8 +150,8 @@
     "avgCpu": 240.24
   },
   "swoole-php-app-v6.2.6": {
-    "peakMemMb": 41.31,
-    "avgMemMb": 25.95,
-    "avgCpu": 144.33
+    "peakMemMb": 146.01,
+    "avgMemMb": 82.08,
+    "avgCpu": 310.96
   }
 }

@@ -316,7 +316,9 @@ GET http://localhost:3000/rpc/perf_minimal
 - [Results branch (202611241439)](https://github.com/NpgsqlRest/pg_function_load_tests/tree/202611241439) — the exact code that ran
 - [Report](https://github.com/NpgsqlRest/pg_function_load_tests/blob/202611241439/src/_k6/results/202611241439/report.md) — every table, what was at its limit in each test, memory, time in PostgreSQL, service footprint
 - [Raw dataset](https://github.com/NpgsqlRest/pg_function_load_tests/tree/202611241439/src/_k6/results/202611241439) — `results_extended.csv` (start here), `results.csv`, 1,364 k6 summaries, per-second resource samples
-- 193 of the tests were repeated on the same server after PostgreSQL had refused connections during them (`max_connections` was too low for 31 services); the report says which, and the originals are in `superseded/`
+- 193 of the tests were repeated on the same server after PostgreSQL had refused connections during them (`max_connections` was too low for 31 services)
+- PostgREST and Swoole were corrected and repeated in all 44 tests on a second server of the same type: PostgREST had run with 10 database connections instead of 100 (its configuration file was not read), and the Swoole service had served four requests at a time. Two unchanged services ran with them as a check and came out at 98.5% and 101.3% of their first numbers
+- The report says which tests were repeated and why; the original results are in `superseded/`
 
 **July 2026 round** — 20 services, 760 tests, full fairness overhaul:
 

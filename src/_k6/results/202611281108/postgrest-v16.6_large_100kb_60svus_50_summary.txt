@@ -1,0 +1,22 @@
+     ✓ postgrest-v16.6 status is 200
+     ✓ postgrest-v16.6 response is JSON
+     ✓ postgrest-v16.6 response has expected size
+
+     checks.........................: 100.00% ✓ 987270      ✗ 0     
+     data_received..................: 34 GB   482 MB/s
+     data_sent......................: 37 MB   522 kB/s
+     hold_reqs......................: 291949  4169.920491/s
+     http_req_blocked...............: avg=4.26µs  min=960ns  med=3.28µs  max=2.89ms  p(90)=5.78µs   p(95)=6.81µs   p(99)=17.75µs 
+     http_req_connecting............: avg=35ns    min=0s     med=0s      max=1.66ms  p(90)=0s       p(95)=0s       p(99)=0s      
+   ✓ http_req_duration..............: avg=9.19ms  min=2.3ms  med=9.25ms  max=51.75ms p(90)=11.99ms  p(95)=13.11ms  p(99)=15.74ms 
+       { expected_response:true }...: avg=9.19ms  min=2.3ms  med=9.25ms  max=51.75ms p(90)=11.99ms  p(95)=13.11ms  p(99)=15.74ms 
+   ✓ http_req_failed................: 0.00%   ✓ 0           ✗ 329090
+     http_req_receiving.............: avg=173.5µs min=24.6µs med=95.03µs max=9.72ms  p(90)=339.11µs p(95)=568.41µs p(99)=1.4ms   
+     http_req_sending...............: avg=28.41µs min=3.87µs med=10.74µs max=8.71ms  p(90)=47.71µs  p(95)=111.02µs p(99)=295.36µs
+     http_req_tls_handshaking.......: avg=0s      min=0s     med=0s      max=0s      p(90)=0s       p(95)=0s       p(99)=0s      
+     http_req_waiting...............: avg=8.99ms  min=2.17ms med=9.06ms  max=51.61ms p(90)=11.76ms  p(95)=12.87ms  p(99)=15.47ms 
+     http_reqs......................: 329090  4700.407038/s
+     iteration_duration.............: avg=9.86ms  min=2.68ms med=9.89ms  max=52.69ms p(90)=12.75ms  p(95)=13.92ms  p(99)=16.59ms 
+     iterations.....................: 329090  4700.407038/s
+     vus............................: 50      min=5         max=50  
+     vus_max........................: 50      min=50        max=50  
